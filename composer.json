@@ -34,7 +34,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "ms_google_font",
-            "version": "1.0.0",
+            "version": "1.2.2",
             "Package": {
                 "providesPackages": {}
             }
